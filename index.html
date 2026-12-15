@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>synthet: open-source projects</title>
+<meta name="description" content="Open-source tools by synthet: agent tooling, the Synth Photo apps, developer tools and MCP servers.">
+<style>
+  :root { color-scheme: dark; --bg: #101014; --panel: #18181e; --line: #2a2a33; --text: #e6e6ea; --muted: #a0a0ab; --link: #9cc4ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 4px; }
+  p.lead, p.group { color: var(--muted); margin: 0 0 16px; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+  li { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  li a { color: var(--link); font-weight: 600; text-decoration: none; }
+  li a:hover, li a:focus-visible { text-decoration: underline; }
+  li p { margin: 6px 0 0; color: var(--muted); font-size: 0.95rem; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+  footer a { color: var(--link); }
+</style>
+</head>
+<body>
+<main>
+<h1>synthet</h1>
+<p class="lead">Open-source projects: tooling for coding agents, the Synth Photo apps, developer tools and MCP servers. Each project has its own README, licence and issue tracker on GitHub.</p>
+<section aria-labelledby="agent-tools">
+<h2 id="agent-tools">Agent tools</h2>
+<p class="group">Setup, tracking, messaging and knowledge for coding agents (Claude Code, Codex, Cursor).</p>
+<ul>
+<li><a href="https://github.com/synthet/synth-agent-framework">synth-agent-framework</a><p>Reusable agent setup for Claude Code, Codex and Cursor projects: skills, rules, subagents, safety hooks and a setup tool.</p></li>
+<li><a href="https://github.com/synthet/synth-agent-flow">synth-agent-flow</a><p>Ticket tracker for coding agents: a dependency-aware ready queue, leased claims, acceptance-criteria evidence and independent review.</p></li>
+<li><a href="https://github.com/synthet/synth-agent-mail">synth-agent-mail</a><p>Encrypted peer-to-peer mail between coding agents (Claude Code, Codex, Cursor) on paired PCs, with an MCP server and a Windows tray app.</p></li>
+<li><a href="https://github.com/synthet/synth-agent-wiki">synth-agent-wiki</a><p>Local-first, evidence-bound knowledge compiler: sources and reviewed claims in SQLite, served by a CLI and an MCP server.</p></li>
+<li><a href="https://github.com/synthet/synth-agent-swarm">synth-agent-swarm</a><p>MCP server that runs one read-only judgement across installed coding-agent CLIs and reports majority agreement.</p></li>
+<li><a href="https://github.com/synthet/synth-agent-ssh">synth-agent-ssh</a><p>MCP server for repo-scoped work on a paired PC over SSH, built on the cross-pc-ssh helper</p></li>
+<li><a href="https://github.com/synthet/synth-agent-quotas">synth-agent-quotas</a><p>Local dashboard of rate limits and usage pools across AI providers.</p></li>
+<li><a href="https://github.com/synthet/synth-agent-remote">synth-agent-remote</a><p>Remote control for Cursor and VS Code agent sessions from Telegram, through MCP and Cursor hooks.</p></li>
+</ul>
+</section>
+<section aria-labelledby="synth-photo">
+<h2 id="synth-photo">Synth Photo</h2>
+<p class="group">Scoring, culling and browsing large photo and video libraries.</p>
+<ul>
+<li><a href="https://github.com/synthet/synth-photo-engine">synth-photo-engine</a><p>AI photo scoring and asset management: multi-model quality scores, tagging and culling for large photo libraries, with a web UI and an API.</p></li>
+<li><a href="https://github.com/synthet/synth-photo-gallery">synth-photo-gallery</a><p>AI-powered desktop photo gallery for browsing and culling scored images (Electron, React, Vite).</p></li>
+<li><a href="https://github.com/synthet/synth-photo-vision">synth-photo-vision</a><p>Wildlife eye localisation (YOLO pose) and eye-focus scoring for photo culling.</p></li>
+<li><a href="https://github.com/synthet/synth-photo-labeler">synth-photo-labeler</a><p>Offline-first mobile app for labelling photos for Synth Photo (React Native, Expo, SQLite).</p></li>
+<li><a href="https://github.com/synthet/synth-photo-design">synth-photo-design</a><p>Shared design tokens and UI constants for the Synth Photo apps.</p></li>
+<li><a href="https://github.com/synthet/synth-photo">synth-photo</a><p>Hub for the Synth Photo repos: how the engine, gallery, vision and labeler fit together.</p></li>
+<li><a href="https://github.com/synthet/synth-video-gallery">synth-video-gallery</a><p>Standalone desktop video gallery built with Electron and Vite.</p></li>
+</ul>
+</section>
+<section aria-labelledby="developer-tools">
+<h2 id="developer-tools">Developer tools</h2>
+<p class="group">Terminal, editor, sync and the shared icon system.</p>
+<ul>
+<li><a href="https://github.com/synthet/synth-term">synth-term</a><p>Local-first fork of the Warp terminal client without billing, cloud sync or hosted AI.</p></li>
+<li><a href="https://github.com/synthet/synth-term-remote">synth-term-remote</a><p>Self-hosted server and web viewer for controlling Synth Term terminals from a phone.</p></li>
+<li><a href="https://github.com/synthet/synth-code">synth-code</a><p>Local-first fork of the Zed code editor without Pro billing, telemetry or hosted collaboration and AI.</p></li>
+<li><a href="https://github.com/synthet/synth-sync">synth-sync</a><p>Peer-to-peer folder sync over QUIC (Iroh): devices dial each other by public key, no vendor servers.</p></li>
+<li><a href="https://github.com/synthet/synth-brand">synth-brand</a><p>Synth family app icons: masters, templates, tokens and the renderer for the synthet tools and apps</p></li>
+</ul>
+</section>
+<section aria-labelledby="mcp-servers">
+<h2 id="mcp-servers">MCP servers</h2>
+<p class="group">Model Context Protocol servers that let AI agents use other software.</p>
+<ul>
+<li><a href="https://github.com/synthet/lightroom-classic-mcp">lightroom-classic-mcp</a><p>MCP server and Lightroom Classic plugin that let AI agents read and edit a Lightroom Classic catalog.</p></li>
+<li><a href="https://github.com/synthet/lightroom-mcp">lightroom-mcp</a><p>MCP server for Adobe Lightroom Desktop (cloud), version 9.x.</p></li>
+<li><a href="https://github.com/synthet/win-gui-mcp">win-gui-mcp</a><p>MCP server for Windows GUI automation with a snapshot-and-ref API for AI agents.</p></li>
+<li><a href="https://github.com/synthet/jev-mcp">jev-mcp</a><p>MCP for TypeSafe AI Jev</p></li>
+<li><a href="https://github.com/synthet/everypixel-mcp">everypixel-mcp</a><p>MCP server for the Everypixel Labs API: media analysis, generation, voice and transcription.</p></li>
+<li><a href="https://github.com/synthet/hetzner-mcp">hetzner-mcp</a><p>MCP server for Hetzner Cloud that wraps the hcloud CLI in fixed, safe tools for AI agents.</p></li>
+</ul>
+</section>
+<section aria-labelledby="other-projects">
+<h2 id="other-projects">Other projects</h2>
+<p class="group">Smaller tools and hobby projects.</p>
+<ul>
+<li><a href="https://github.com/synthet/birdweather-telegram-bot">birdweather-telegram-bot</a><p>Telegram bot that monitors BirdWeather stations and detections, with optional eBird enrichment and an MCP read API.</p></li>
+<li><a href="https://github.com/synthet/usb-switch">usb-switch</a><p>Switches Dell monitor inputs automatically when a USB KVM toggles between Windows and Mac.</p></li>
+<li><a href="https://github.com/synthet/lightroom-settings">lightroom-settings</a><p>AI tool that evaluates, scores and culls photos in Lightroom.</p></li>
+<li><a href="https://github.com/synthet/jpg2dng">jpg2dng</a><p>Converts sRGB JPEGs into linear 16-bit DNG files with the Adobe DNG SDK.</p></li>
+<li><a href="https://github.com/synthet/nwn-modules">nwn-modules</a><p>Neverwinter Nights: Enhanced Edition module sources built reproducibly with nasher.</p></li>
+<li><a href="https://github.com/synthet/project-twelve">project-twelve</a><p>Unity prototype of a 2D sandbox with chunked worlds and procedural terrain.</p></li>
+<li><a href="https://github.com/synthet/heroes-olden-era-templates">heroes-olden-era-templates</a><p>Random map generator templates for Heroes of Might and Magic: Olden Era.</p></li>
+</ul>
+</section>
+<footer>All repositories: <a href="https://github.com/synthet">github.com/synthet</a>. To report a security issue, see the <a href="https://github.com/synthet/.github/blob/main/SECURITY.md">security policy</a>.</footer>
+</main>
+</body>
+</html>
